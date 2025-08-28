@@ -1,0 +1,21 @@
+chaicode site:
+`I want you to take control 
+  and go to ui.chaicode.com, 
+  then click on 'Authentication' on left sidebar, 
+  then click on 'Sign Up' (Authentication > Sign Up),
+  take screen shot and analyze it that fileds are clicked properly or not,
+  and fill the signup form with First Name: Naveen , take screenshot and check,
+  Last Name: Kumar, take screenshot and check,
+  fill Email: naveen@gmail.com, take screenshot and check,
+  and password: hello@123, take screenshot and check.
+  then submit the form by clicking on create account button.
+  also take screenshot before and after submitting the form and then close the browser.`
+
+Instagram Signup:
+`Goto instagram and do a Signup.,
+  In field Mobile number or Email: 'naveen.test@gmail.com'
+  Password: 'Hello@12345'
+  Full Name: 'Naveen Kumar'
+  Username: 'Hello_from_naveen'
+  and then click on Signup button.
+  Check with screenshot at every step.`
